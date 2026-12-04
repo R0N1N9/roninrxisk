@@ -4,7 +4,7 @@ Activism and advocacy: psychiatric medication harm and post-SSRI sexual dysfunct
 
 Independent project, not affiliated with RxISK.org.
 
-A [RoninSec](https://r0n1n9.github.io/roninsec/) brand. Live at https://r0n1n9.github.io/roninrxisk/
+A [RoninSec](https://roninsec.org/) brand. Live at https://r0n1n9.github.io/roninrxisk/
 
 ![RoninRxISK landing page: "Psychiatric medication harm, tracked like a vulnerability."](docs/screenshots/hero.png)
 
