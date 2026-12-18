@@ -37,6 +37,8 @@
   .brand{display:flex;align-items:baseline;gap:10px}
   .brand .by{font-family:var(--mono);font-size:12px;color:var(--muted);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
   .brand .by:hover{color:var(--text)}
+  .rs{font-weight:inherit;color:var(--text)}
+  .rs span{color:var(--hi)}
   .brand .by,nav a.blog{white-space:nowrap}
   @media (max-width:520px){.brand .by{display:none}}
   @media (max-width:760px){nav a:not(.blog){display:none}}
@@ -86,7 +88,7 @@
 
 <header class="nav">
   <div class="wrap">
-    <div class="brand"><a class="logo" href="#top">Ronin<span>RxISK</span></a><a class="by" href="https://roninsec.org/">by RoninSec</a></div>
+    <div class="brand"><a class="logo" href="#top">Ronin<span>RxISK</span></a><a class="by" href="https://roninsec.org/">by <b class="rs">Ronin<span>Sec</span></b></a></div>
     <nav>
       <a href="#pssd">What is PSSD</a>
       <a href="#timeline">Recognition</a>
@@ -102,7 +104,7 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="tag">// By <a href="https://roninsec.org/" style="color:inherit">RoninSec</a> · Activism &amp; advocacy</div>
+    <div class="tag">// By <a href="https://roninsec.org/" style="color:inherit"><b class="rs">Ronin<span>Sec</span></b></a> · Activism &amp; advocacy</div>
     <h1>Psychiatric medication harm, tracked like a vulnerability.</h1>
     <p class="lede">Research, regulator actions and ways to report harm for post-SSRI sexual dysfunction (PSSD) and other lasting drug harms.</p>
     <div class="btns">
@@ -267,7 +269,7 @@
     <div class="blogband">
       <div>
         <div class="tag">// part of the Ronin network</div>
-        <h2>RoninRxISK by RoninSec</h2>
+        <h2>RoninRxISK by <b class="rs">Ronin<span>Sec</span></b></h2>
         <p>More from RoninSec at <a href="https://roninsec.org/">roninsec.org</a>.</p>
       </div>
       <a class="btn primary" data-blog href="https://roninsec.org/#network">Back to RoninSec →</a>
@@ -291,7 +293,7 @@
 
 <footer>
   <div class="wrap row">
-    <div><span class="logo">Ronin<span style="color:var(--accent)">RxISK</span></span> · Psych med harm &amp; PSSD research · by <a href="https://roninsec.org/">RoninSec</a><br><span style="font-size:13px">Independent project — not affiliated with RxISK.org.</span></div>
+    <div><span class="logo">Ronin<span style="color:var(--accent)">RxISK</span></span> · Psych med harm &amp; PSSD research · by <a href="https://roninsec.org/"><b class="rs">Ronin<span>Sec</span></b></a><br><span style="font-size:13px">Independent project — not affiliated with RxISK.org.</span></div>
     <div>Informational only — not medical advice. Last reviewed November 2026.</div>
   </div>
 </footer>
